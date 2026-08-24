@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#C6A76D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="6" fill="#C6A76D"/>
+  <text x="50" y="50" font-family="Sora, sans-serif" font-weight="700" font-size="26" fill="#2B2E33">Déploiement</text>
+  <text x="50" y="74" font-family="Plus Jakarta Sans, sans-serif" font-size="13" fill="#8C8A82">Où tournent réellement le frontend et le backend</text>
+
+  <rect x="525" y="110" width="150" height="60" rx="8" fill="#FFFFFF" stroke="#2B2E33" stroke-width="1.2"/>
+  <text x="600" y="145" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="14" fill="#2B2E33">Navigateur</text>
+
+  <rect x="100" y="250" width="450" height="170" rx="12" fill="none" stroke="#8C8A82" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="120" y="280" font-family="Sora, sans-serif" font-weight="600" font-size="14" fill="#2B2E33">Hébergement frontend (Netlify)</text>
+  <rect x="150" y="320" width="220" height="70" rx="8" fill="#FFFFFF" stroke="#2B2E33" stroke-width="1.2"/>
+  <text x="260" y="350" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="14" fill="#2B2E33">Bundle React</text>
+  <text x="260" y="368" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#8C8A82">Fichiers statiques (CDN)</text>
+
+  <rect x="620" y="250" width="500" height="170" rx="12" fill="none" stroke="#8C8A82" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="640" y="280" font-family="Sora, sans-serif" font-weight="600" font-size="14" fill="#2B2E33">Hébergement backend (Railway)</text>
+  <rect x="670" y="320" width="180" height="70" rx="8" fill="#FFFFFF" stroke="#2B2E33" stroke-width="1.2"/>
+  <text x="760" y="350" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="14" fill="#2B2E33">Express</text>
+  <text x="760" y="368" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#8C8A82">API REST</text>
+
+  <rect x="900" y="320" width="180" height="70" rx="8" fill="#FFFFFF" stroke="#2B2E33" stroke-width="1.2"/>
+  <text x="990" y="350" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="14" fill="#2B2E33">PostgreSQL</text>
+  <text x="990" y="368" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#8C8A82">Base managée</text>
+
+  <line x1="850" y1="355" x2="898" y2="355" stroke="#C6A76D" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="560" y1="170" x2="300" y2="248" stroke="#C6A76D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="330" y="220" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#8C8A82">Chargement de l'app (HTTPS)</text>
+
+  <line x1="640" y1="170" x2="850" y2="248" stroke="#C6A76D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="780" y="220" font-family="Plus Jakarta Sans, sans-serif" font-size="11" fill="#8C8A82">Appels API (HTTPS)</text>
+
+ 
+
+  <rect x="1096" y="460" width="12" height="12" rx="2" fill="#2B2E33"/>
+  <rect x="1110" y="460" width="12" height="12" rx="2" fill="none" stroke="#C6A76D" stroke-width="1.5"/>
+  <rect x="1096" y="474" width="12" height="12" rx="2" fill="none" stroke="#C6A76D" stroke-width="1.5"/>
+  <rect x="1110" y="474" width="12" height="12" rx="2" fill="#2B2E33"/>
+  <text x="1136" y="478" font-family="Sora, sans-serif" font-weight="700" font-size="13" fill="#2B2E33">Lodeware</text>
+</svg>

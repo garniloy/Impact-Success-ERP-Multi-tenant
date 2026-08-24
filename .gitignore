@@ -1,0 +1,8 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local export artifacts (if you generate screenshots/diagrams via a tool locally)
+*.tmp
+/export/
